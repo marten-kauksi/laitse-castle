@@ -49,7 +49,7 @@ consent, which would be withdrawable and therefore unusable for a statutory regi
 
 **Business prerequisite (outside this build):** commercial accommodation in Estonia
 requires registration as a *majutusettevõte* in the Majandustegevuse register (MTR).
-Confirm Nevaliste OÜ is registered before go-live.
+Confirm Laitse Loss Resto OÜ is registered before go-live.
 
 ---
 
@@ -443,7 +443,7 @@ compromised mailbox into a register breach. Staff open Supabase for details.
 ## 13. Open items
 
 1. Confirm the Supabase project region is EU and the DPA is accepted.
-2. Confirm Nevaliste OÜ is registered as a *majutusettevõte* in MTR before go-live.
+2. Confirm Laitse Loss Resto OÜ is registered as a *majutusettevõte* in MTR before go-live.
 3. Decide who at the castle holds Supabase dashboard access, and ensure those accounts
    have 2FA — dashboard access reads the full register.
 4. Print/produce the QR code for the front desk once the route is live.

@@ -48,7 +48,7 @@ select vault.delete_secret((select id from vault.secrets where name = 'checkin_n
 **Remaining:**
 
 1. Verify `laitsecastle.ee` in Resend, then drop `checkin_notify_from` as above.
-2. Confirm Nevaliste OÜ is registered as a *majutusettevõte* in MTR.
+2. Confirm Laitse Loss Resto OÜ is registered as a *majutusettevõte* in MTR.
 3. Restrict Supabase dashboard access + enable 2FA — it reads the full guest register.
 4. Write the internal Art. 30 record of processing (not published; produced if AKI asks).
 5. Three test rows from 00:24/00:37 are still in `guest_registrations` — delete when done.
